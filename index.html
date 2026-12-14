@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f7f2e7">
+<meta name="description" content="Karina &amp; Paulo vão se casar no Condado de Prata, em Nova Prata, na Serra Gaúcha.">
+<meta property="og:title" content="Karina &amp; Paulo · Uma festa no Condado">
+<meta property="og:description" content="Karina &amp; Paulo vão se casar no Condado de Prata, em Nova Prata, na Serra Gaúcha.">
+<title>Karina &amp; Paulo · Uma festa no Condado</title>
+<link rel="preload" href="fontes/romano.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('reveal-on');setTimeout(function(){if(!window.__revealReady)document.documentElement.classList.remove('reveal-on')},2500)</script>
+<script src="video/legendas.js" charset="utf-8" defer></script>
+<script src="livro.js" defer></script>
+</head>
+<body id="inicio">
+<svg class="sprites" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>
+<g id="ramo"><path d="M1 25Q32 27 65 4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 25Q16 16 11 10Q6 17 10 25M20 24Q29 15 24 6Q17 16 20 24M33 20Q42 10 38 2Q30 9 33 20M47 14Q59 6 52 1Q47 5 47 14M14 25Q24 25 26 32Q19 33 14 25M28 22Q43 19 44 27Q35 28 28 22M41 17Q56 13 56 21Q49 23 41 17M53 12Q61 1 72 2Q68 9 53 12"/></g>
+<symbol id="sprig" viewBox="0 0 166 36"><g fill="currentColor"><use href="#ramo" transform="translate(73 0) scale(-1 1)"/><use href="#ramo" x="93"/><path d="M83 8Q84 19 91 21Q84 22 83 33Q82 22 75 21Q82 19 83 8"/></g></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M2 8h20v4H2zM12 8v13M12 8C1 8 5 0 9 4Q11 5 12 8C23 8 19 0 15 4Q13 5 12 8"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="note" viewBox="0 0 24 24"><circle cx="8" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M9 18V6l12-2.5V16h-2V8.2l-8 1.7V18z"/></symbol>
+<symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="portal" id="portal" hidden>
+ <div class="portal-in">
+  <p class="portal-kicker">The journey so far</p>
+  <p class="portal-title">Karina <em>&amp;</em> Paulo</p>
+  <button type="button" class="portal-btn" id="portal-btn"><svg class="icon icon-fill" aria-hidden="true"><use href="#note"/></svg><span>Begin the journey</span></button>
+  <p class="portal-note">com som</p>
+ </div>
+</div>
+<header class="site-header" id="topo">
+ <a class="monogram" aria-label="Karina e Paulo, voltar ao início" href="#inicio">K<i>&amp;</i>P</a>
+ <nav id="nav" aria-label="Seções do site">
+  <a href="#convite">O convite</a>
+  <a href="#festa">A festa</a>
+  <a href="#receitas">Receitas</a>
+  <a href="#viagem">A viagem</a>
+  <a href="#album">Álbum</a>
+ </nav>
+ <a class="btn btn-small header-cta" href="#presente"><svg class="icon" aria-hidden="true"><use href="#gift"/></svg><span>Nosso presente</span></a>
+ <button id="menu" class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="sr-only">Abrir menu</span><span class="bar" aria-hidden="true"></span><span class="bar" aria-hidden="true"></span></button>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+<section class="hero" aria-labelledby="titulo">
+ <video class="hero-video" id="filme" autoplay muted loop playsinline preload="auto" poster="video/poster.jpg" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback>
+  <source src="video/KarinaPaulo_UmAnelSo_16x9.mp4" type="video/mp4" media="(orientation: portrait)">
+  <source src="video/KarinaPaulo_UmAnelSo_16x9.mp4" type="video/mp4">
+ </video>
+ <script>(function(){var v=document.getElementById('filme'),p=matchMedia('(orientation: portrait)').matches;v.muted=true;if(p)v.poster='video/poster_9x16.jpg';if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.autoplay=false;v.preload='metadata'}})()</script>
+ <div class="hero-content">
+  <svg class="orn" aria-hidden="true"><use href="#sprig"/></svg>
+  <p class="eyebrow" lang="en">The journey so far</p>
+  <h1 id="titulo">Karina <i>&amp;</i> Paulo</h1>
+ </div>
+ <a class="hero-cue" href="#convite"><span class="sr-only">Ir para o convite</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+ <button type="button" class="sound" id="sound" aria-label="Ativar som"><svg class="icon icon-fill" aria-hidden="true"><use href="#note"/></svg><svg class="icon slash" aria-hidden="true"><path d="M4 20 20 4"/></svg></button>
+</section>
+<div class="hero-subs" id="legenda" aria-hidden="true"><p lang="en"></p></div>
+
+<section id="convite" class="section" aria-labelledby="convite-titulo">
+ <div class="wrap split">
+  <figure class="photo-frame" data-reveal>
+   <img alt="Karina e Paulo abraçados ao lado da toca azul, sob as araucárias do Condado de Prata" src="fotos/casinha.jpg" width="775" height="1033" loading="lazy">
+   <figcaption>Condado de Prata · Nova Prata, RS</figcaption>
+  </figure>
+  <div class="copy" data-reveal>
+   <p class="eyebrow"><span class="num">I</span> O convite</p>
+   <h2 id="convite-titulo">Tem lugar pra você <i>à nossa mesa.</i></h2>
+   <p>Sabe a casinha azul da foto? Ela fica no <strong>Condado de Prata</strong>, em Nova Prata, na Serra Gaúcha. É lá que a gente vai se casar!</p>
+   <p>Já imaginamos todo mundo junto numa mesa bem comprida, daquelas em que o pão passa de mão em mão e a conversa continua muito depois da sobremesa. Vem festejar com a gente?</p>
+   <p class="signature">Com carinho, Karina e Paulo</p>
+   <dl class="facts">
+    <div><dt><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Onde</dt><dd>Condado de Prata<br>Nova Prata, RS</dd></div>
+    <div><dt><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Quando</dt><dd>Em breve, vamos contar a data e o horário.</dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section id="festa" class="section section-sand" aria-labelledby="festa-titulo">
+ <div class="wrap split split-reverse">
+  <div class="copy" data-reveal>
+   <p class="eyebrow"><span class="num">II</span> A festa</p>
+   <h2 id="festa-titulo">Um banquete <i>sob as araucárias</i></h2>
+   <p>Música, luzes entre os galhos e todo mundo à mesma mesa. Já dá até pra sentir o cheiro do pão. Aqui vai uma provinha do que estamos planejando.</p>
+   <div class="menu-list">
+    <details open><summary>Para começar</summary><p>Pães de trigo e centeio, queijos curados, mel, scones e geleia de framboesa.</p></details>
+    <details><summary>As travessas do Condado</summary><p>Leitão e carne assada, batatas douradas, cogumelos com alho-poró e uma salada de folhas e maçã.</p></details>
+    <details><summary>Uma pausa para os doces</summary><p>Torta de maçã, bolinhos de mel, peras ao vinho e o nosso bolo com frutas silvestres.</p></details>
+    <details><summary>Para brindar</summary><p>Hidromel, vinhos, suco de uva, água e chá de ervas. Cada um levanta a sua caneca com o que mais gosta.</p></details>
+   </div>
+  </div>
+  <figure class="arch" data-reveal>
+   <img loading="lazy" src="banquete.jpg" width="1122" height="1402" alt="Aquarela da mesa de casamento entre araucárias com flores, travessas e lanternas">
+  </figure>
+ </div>
+</section>
+
+<section id="receitas" class="book-section" aria-labelledby="receitas-titulo">
+ <svg class="sprites" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>
+  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8c6a2e"/><stop offset=".28" stop-color="#e8cd8a"/><stop offset=".42" stop-color="#fff0c2"/><stop offset=".58" stop-color="#b8913f"/><stop offset=".8" stop-color="#7d5c24"/><stop offset="1" stop-color="#d9b96f"/></linearGradient>
+  <symbol id="sprig-foil" viewBox="0 0 166 36"><g fill="url(#foil)" stroke="url(#foil)"><use href="#ramo" transform="translate(73 0) scale(-1 1)"/><use href="#ramo" x="93"/><path d="M83 8Q84 19 91 21Q84 22 83 33Q82 22 75 21Q82 19 83 8"/></g></symbol>
+  <symbol id="flourish" viewBox="0 0 80 80"><g fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round"><path d="M3 62V13Q3 3 13 3H62"/><path d="M10 46V18Q10 10 18 10H46"/><path d="M18 18C31 18 35 31 27 35C21 38 17 31 22 28"/></g><g fill="url(#foil)"><path d="M31 10C37 5 45 5 50 10C44 13 37 13 31 10Z"/><path d="M10 31C5 37 5 45 10 50C13 44 13 37 10 31Z"/><circle cx="36" cy="36" r="2"/><circle cx="62" cy="3" r="1.6"/><circle cx="3" cy="62" r="1.6"/></g></symbol>
+ </defs></svg>
+ <header class="book-head" data-reveal>
+  <div class="book-head-title">
+   <p class="eyebrow">Receitas do Condado</p>
+   <h2 id="receitas-titulo">À mesa de <i>Karina e Paulo</i></h2>
+  </div>
+ </header>
+ <div class="book-stage" id="bookStage">
+  <div class="book" id="livro" tabindex="0" role="region" aria-roledescription="livro" aria-label="Livro de receitas do Condado" aria-describedby="bookHelp">
+   <div class="page page-endpaper" data-title="Folha de guarda">
+    <div class="ex-libris"><p class="ex-kicker">Ex libris</p><p class="ex-names">Karina <i>&amp;</i> Paulo</p><svg class="orn" aria-hidden="true" focusable="false"><use href="#sprig"/></svg></div>
+   </div>
+   <div class="page page-paper page-title" data-title="Folha de rosto">
+    <div class="page-inner">
+     <p class="tp-kicker">Receitas do Condado</p>
+     <svg class="orn" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+     <p class="tp-title">À mesa de <i>Karina e Paulo</i></p>
+     <p class="tp-sub">inspiradas na Terra-média</p>
+    </div>
+   </div>
+   <figure class="page page-art" data-title="Pães de trigo e centeio">
+    <img src="receitas/receita01.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de pães de trigo e centeio numa cesta de vime, com espigas e uma toca de hobbit ao fundo">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Pães de trigo e centeio" aria-labelledby="receita-1">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">I</span><span class="sr-only">Receita 1</span></p>
+     <h3 id="receita-1">Pães de trigo e centeio</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 2 pães</p>
+     <h4>Ingredientes</h4>
+     <p>350 g de farinha de trigo, 150 g de farinha de centeio, 340 ml de água morna, 7 g de fermento biológico seco, 10 g de sal e 1 colher de sopa de mel.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Dissolva o mel e o fermento na água. Junte as farinhas e o sal.</li>
+      <li>Sove por 10 minutos com as mãos úmidas. Cubra e deixe dobrar de volume.</li>
+      <li>Forme dois pães redondos e deixe crescer por 35 minutos em assadeira enfarinhada.</li>
+      <li>Faça um corte em cada topo e asse a 220 °C por 30 a 35 minutos. Deixe esfriar sobre uma grade. O segundo pão já tem compromisso com o segundo café.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">4</span>
+   </article>
+   <figure class="page page-art" data-title="Queijos curados com mel">
+    <img src="receitas/receita02.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de queijos curados e um pote de mel com pegador sobre uma tábua de madeira">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Queijos curados com mel" aria-labelledby="receita-2">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">II</span><span class="sr-only">Receita 2</span></p>
+     <h3 id="receita-2">Queijos curados com mel</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 6 porções</p>
+     <h4>Ingredientes</h4>
+     <p>150 g de queijo serrano curado, 150 g de parmesão, 100 g de queijo azul, 4 colheres de sopa de mel, 1 ramo de alecrim e raspas de meia laranja.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Retire os queijos da geladeira 20 minutos antes de servir.</li>
+      <li>Aqueça o mel com o alecrim em fogo baixo por 1 minuto.</li>
+      <li>Desligue, acrescente as raspas e retire o ramo após 5 minutos.</li>
+      <li>Corte o serrano em cunhas, quebre o parmesão em lascas e sirva com o queijo azul e o mel à parte. Deixe uma colher de guarda junto ao pote.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">6</span>
+   </article>
+   <figure class="page page-art" data-title="Scones com geleia de framboesa">
+    <img src="receitas/receita03.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de scones recheados com geleia de framboesa, ao lado de um pote de geleia e de framboesas frescas">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Scones com geleia de framboesa" aria-labelledby="receita-3">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">III</span><span class="sr-only">Receita 3</span></p>
+     <h3 id="receita-3">Scones com geleia de framboesa</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 8 scones</p>
+     <h4>Ingredientes</h4>
+     <p>250 g de farinha de trigo, 12 g de fermento químico, 70 g de manteiga gelada, 140 ml de leite, 1 pitada de sal, 90 g de açúcar, 180 g de framboesas e 1 colher de sopa de suco de limão.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Cozinhe as frutas com o limão e 65 g de açúcar por 12 a 15 minutos, até engrossar. Deixe esfriar.</li>
+      <li>Misture farinha, fermento, sal e o açúcar restante. Esfarele a manteiga nessa mistura com as pontas dos dedos.</li>
+      <li>Junte o leite e aperte a massa sem sovar. Abra com 3 cm de altura e corte oito discos, reunindo as aparas.</li>
+      <li>Asse em forno preaquecido a 210 °C por 15 a 18 minutos. Abra os scones mornos e recheie. Mancha de geleia no colete conta como elogio.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">8</span>
+   </article>
+   <figure class="page page-art" data-title="Leitão assado">
+    <img src="receitas/receita04.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de um leitão assado numa travessa com batatas e cebolas, diante de uma toca de hobbit com lanternas">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Leitão assado" aria-labelledby="receita-4">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">IV</span><span class="sr-only">Receita 4</span></p>
+     <h3 id="receita-4">Leitão assado</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 6 porções</p>
+     <h4>Ingredientes</h4>
+     <p>1,8 kg de pernil de leitão com pele, 18 g de sal, 4 dentes de alho, 1 colher de chá de erva-doce, 200 ml de suco de maçã e 3 cebolas.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Amasse o alho com a erva-doce e metade do sal. Esfregue na carne e reserve o restante do sal para a pele.</li>
+      <li>Faça uma cama de cebolas em rodelas. Deite o pernil por cima, pele para cima, e despeje o suco ao redor.</li>
+      <li>Seque e salgue a pele. Asse a 165 °C por cerca de 2h30, repondo água quente no fundo se secar.</li>
+      <li>Aumente para 230 °C até a pele ficar crocante e o centro atingir pelo menos 75 °C longe do osso. Deixe repousar 15 minutos. A primeira pururuca cabe a quem lavou a assadeira da última festa.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">10</span>
+   </article>
+   <figure class="page page-art" data-title="Carne assada com ervas">
+    <img src="receitas/receita05.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de uma peça de carne assada com crosta de ervas, já fatiada sobre uma tábua">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Carne assada com ervas" aria-labelledby="receita-5">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">V</span><span class="sr-only">Receita 5</span></p>
+     <h3 id="receita-5">Carne assada com ervas</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 6 porções</p>
+     <h4>Ingredientes</h4>
+     <p>1 kg de miolo de alcatra em peça, 12 g de sal, 2 colheres de sopa de azeite, 1 colher de sopa de mostarda, 1 colher de sopa de folhas de tomilho e 1 de alecrim picado.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Seque a carne, tempere com sal e aqueça o forno a 200 °C.</li>
+      <li>Doure a peça no azeite em frigideira quente por 2 minutos de cada lado.</li>
+      <li>Pincele a mostarda, cubra com as ervas e asse por cerca de 35 a 50 minutos, até o centro marcar 65 °C.</li>
+      <li>Descanse 10 minutos e fatie contra as fibras. Regue com o caldo da assadeira antes que alguém chegue com um pão.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">12</span>
+   </article>
+   <figure class="page page-art" data-title="Batatas douradas">
+    <img src="receitas/receita06.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de batatas douradas com alecrim numa tigela de cerâmica">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Batatas douradas" aria-labelledby="receita-6">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">VI</span><span class="sr-only">Receita 6</span></p>
+     <h3 id="receita-6">Batatas douradas</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 4 porções</p>
+     <h4>Ingredientes</h4>
+     <p>800 g de batatas, 3 colheres de sopa de azeite, 1 colher de sopa de fubá fino, 1 colher de chá de sal e 2 ramos de alecrim.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Corte as batatas em pedaços de 4 cm e cozinhe em água por 8 minutos após levantar fervura.</li>
+      <li>Escorra e sacuda a panela tampada para arrepiar as bordas.</li>
+      <li>Envolva no azeite, no fubá e no sal. Espalhe em uma só camada.</li>
+      <li>Asse a 220 °C por 40 minutos, virando na metade e juntando o alecrim nos últimos 10 minutos. Conte as batatas antes de chamar os ajudantes.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">14</span>
+   </article>
+   <figure class="page page-art" data-title="Cogumelos com alho-poró">
+    <img src="receitas/receita07.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de cogumelos refogados com anéis de alho-poró numa frigideira de ferro">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Cogumelos com alho-poró" aria-labelledby="receita-7">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">VII</span><span class="sr-only">Receita 7</span></p>
+     <h3 id="receita-7">Cogumelos com alho-poró</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 4 porções</p>
+     <h4>Ingredientes</h4>
+     <p>400 g de cogumelos-paris, 1 alho-poró, 30 g de manteiga, 1 colher de sopa de azeite, 1 colher de chá de vinagre de maçã, sal e pimenta a gosto.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Corte os cogumelos ao meio. Fatie a parte clara do alho-poró em anéis e lave bem.</li>
+      <li>Doure os cogumelos no azeite em duas levas, por 4 minutos cada. Reserve.</li>
+      <li>Na mesma frigideira, derreta a manteiga e refogue o alho-poró por 5 minutos.</li>
+      <li>Volte os cogumelos, tempere com sal, pimenta e vinagre e mexa por 1 minuto. Sirva na frigideira para poupar o lavador de louça do Condado.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">16</span>
+   </article>
+   <figure class="page page-art" data-title="Salada de folhas e maçã">
+    <img src="receitas/receita08.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de salada de folhas verdes e roxas com fatias de maçã e nozes numa tigela">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Salada de folhas e maçã" aria-labelledby="receita-8">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">VIII</span><span class="sr-only">Receita 8</span></p>
+     <h3 id="receita-8">Salada de folhas e maçã</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 4 porções</p>
+     <h4>Ingredientes</h4>
+     <p>1 pé de alface roxa, 1 maço pequeno de rúcula, 2 maçãs, 50 g de nozes, 3 colheres de sopa de azeite, 2 de suco de limão, 1 colher de chá de mel e sal a gosto.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Higienize e seque as folhas. Rasgue as maiores.</li>
+      <li>Toste as nozes em frigideira seca por 3 minutos e pique grosseiramente.</li>
+      <li>Agite azeite, limão, mel e sal em um vidro bem fechado. Confira a tampa pelo bem do traje de gala.</li>
+      <li>Fatie as maçãs com casca, envolva no molho e misture com as folhas. Termine com as nozes.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">18</span>
+   </article>
+   <figure class="page page-art" data-title="Torta de maçã">
+    <img src="receitas/receita09.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de uma torta de maçã com massa trançada, uma fatia servida, maçãs e canela">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Torta de maçã" aria-labelledby="receita-9">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">IX</span><span class="sr-only">Receita 9</span></p>
+     <h3 id="receita-9">Torta de maçã</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 8 fatias</p>
+     <h4>Ingredientes</h4>
+     <p>400 g de massa brisée pronta, 5 maçãs, 60 g de açúcar mascavo, 1 colher de sopa de amido de milho, 1 colher de chá de canela, suco de meio limão e 1 gema.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Forre uma forma de 22 cm com dois terços da massa e leve à geladeira.</li>
+      <li>Descasque e fatie as maçãs. Misture com açúcar, amido, canela e limão.</li>
+      <li>Recheie a base. Corte o restante da massa em tiras e trance sobre as maçãs.</li>
+      <li>Pincele com a gema e asse a 190 °C por 45 a 55 minutos, até o recheio borbulhar.</li>
+      <li>Espere uma hora para cortar. É o trecho mais longo da jornada.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">20</span>
+   </article>
+   <figure class="page page-art" data-title="Bolinhos de mel">
+    <img src="receitas/receita10.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de bolinhos de mel numa tigela, ao lado de um pote de mel">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Bolinhos de mel" aria-labelledby="receita-10">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">X</span><span class="sr-only">Receita 10</span></p>
+     <h3 id="receita-10">Bolinhos de mel</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 12 bolinhos</p>
+     <h4>Ingredientes</h4>
+     <p>160 g de farinha de trigo, 1 ovo, 90 g de mel, 70 ml de leite, 45 g de manteiga derretida, 6 g de fermento químico e raspas de 1 limão.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Aqueça o forno a 180 °C e unte 12 cavidades de uma forma de minimuffins.</li>
+      <li>Bata o ovo com 65 g de mel, o leite, a manteiga e as raspas.</li>
+      <li>Incorpore a farinha e o fermento. Distribua a massa até três quartos da altura das formas.</li>
+      <li>Asse por 14 a 18 minutos, até o palito sair limpo. Pincele com o mel restante ainda mornos. Doze bolinhos rendem seis pares, segundo a matemática local.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">22</span>
+   </article>
+   <figure class="page page-art" data-title="Peras ao vinho">
+    <img src="receitas/receita11.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de peras ao vinho numa panela de cobre, com canela, anis-estrelado e uvas">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Peras ao vinho" aria-labelledby="receita-11">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">XI</span><span class="sr-only">Receita 11</span></p>
+     <h3 id="receita-11">Peras ao vinho</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 4 porções</p>
+     <h4>Ingredientes</h4>
+     <p>4 peras firmes, 500 ml de vinho tinto seco, 150 ml de água, 100 g de açúcar, 2 tiras de casca de laranja e 1 pau de canela.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Descasque as peras, mantendo os cabinhos, e apare as bases para ficarem em pé.</li>
+      <li>Em panela estreita, ferva o vinho com água, açúcar, casca e canela por 3 minutos.</li>
+      <li>Junte as peras e cozinhe em fogo baixo por 20 a 30 minutos, virando até a faca entrar com facilidade.</li>
+      <li>Retire as frutas e reduza o líquido até cobrir as costas de uma colher. Regue as peras e sirva. Os cabinhos são de enfeite, por mais prática que pareça a alça.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">24</span>
+   </article>
+   <figure class="page page-art" data-title="Bolo com frutas silvestres">
+    <img src="receitas/receita12.jpg" width="627" height="627" loading="lazy" decoding="async" draggable="false" alt="Desenho a giz de um bolo recheado coberto de amoras, mirtilos e framboesas sobre um suporte">
+   </figure>
+   <article class="page page-paper page-recipe" data-title="Bolo com frutas silvestres" aria-labelledby="receita-12">
+    <div class="page-inner">
+     <p class="recipe-num"><span aria-hidden="true">XII</span><span class="sr-only">Receita 12</span></p>
+     <h3 id="receita-12">Bolo com frutas silvestres</h3>
+     <div class="leaf-rule" aria-hidden="true"><svg class="orn" focusable="false"><use href="#sprig"/></svg></div>
+     <p class="recipe-yield"><strong>Rendimento</strong> · 10 fatias</p>
+     <h4>Ingredientes</h4>
+     <p>4 ovos, 160 g de açúcar, 100 ml de óleo, 120 ml de leite, 220 g de farinha de trigo, 10 g de fermento químico, 300 ml de creme de leite fresco gelado, 30 g de açúcar de confeiteiro e 350 g de amoras, mirtilos e framboesas.</p>
+     <h4>Modo de preparo</h4>
+     <ol>
+      <li>Bata os ovos com o açúcar comum até espumar. Misture o óleo e o leite, depois a farinha e o fermento.</li>
+      <li>Divida entre duas formas untadas de 20 cm. Asse a 180 °C por 25 a 30 minutos, até o palito sair limpo. Deixe esfriar.</li>
+      <li>Bata o creme com o açúcar de confeiteiro até formar picos firmes. Amasse um terço das frutas com um garfo.</li>
+      <li>Cubra um disco com o chantili e as frutas amassadas. Assente o segundo disco e decore com as frutas restantes.</li>
+      <li>Refrigere até servir. Reserve a primeira fatia para Karina e Paulo e a segunda para quem conseguiu proteger a primeira.</li>
+     </ol>
+    </div>
+    <span class="folio" aria-hidden="true">26</span>
+   </article>
+   <div class="page page-paper page-colophon" data-title="Fim">
+    <div class="page-inner">
+     <svg class="orn" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+     <p class="colophon-end">Fim</p>
+     <p class="colophon-mono">K<i>&amp;</i>P</p>
+    </div>
+   </div>
+   <div class="page page-endpaper" data-title="Folha de guarda"></div>
+   <div class="page page-leather page-backcover" data-title="Contracapa">
+    <div class="hinge" aria-hidden="true"></div>
+    <div class="blind-frame"><p class="blind-mono">K<i>&amp;</i>P</p></div>
+   </div>
+  </div>
+ </div>
+ <div class="book-nav" id="bookNav" hidden>
+  <button type="button" class="book-btn" id="bookPrev" aria-label="Página anterior" aria-controls="livro"><svg class="icon" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+  <div class="book-meta">
+   <p class="book-count" id="bookCount" aria-live="polite">Páginas 1 e 2 de 29</p>
+   <p class="sr-only" id="bookHelp">Arraste o canto da página, toque na borda ou use as setas para folhear.</p>
+  </div>
+  <button type="button" class="book-btn" id="bookNext" aria-label="Próxima página" aria-controls="livro"><svg class="icon" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+ </div>
+</section>
+
+<section id="viagem" class="section section-dark" aria-labelledby="viagem-titulo">
+ <div class="wrap split">
+  <div class="copy" data-reveal>
+   <p class="eyebrow"><span class="num">III</span> A lua de mel</p>
+   <h2 id="viagem-titulo">De Nova Prata <i>a Hobbiton</i></h2>
+   <p>Depois do nosso “sim” no Condado de Prata, a gente sonha em passar a lua de mel na Nova Zelândia e conhecer Hobbiton, a vila que aparece em <em>O Senhor dos Anéis</em> e <em>O Hobbit</em>.</p>
+   <p>Marcamos no mapa três cantinhos da Terra Média que queremos conhecer juntos.</p>
+   <div id="place" class="place" aria-live="polite"><h3>Hobbiton · Matamata</h3><p>Nas colinas de Waikato, na Ilha Norte, queremos caminhar entre as tocas do Condado e terminar o dia com um banquete na estalagem do Dragão Verde.</p></div>
+   <a class="text-link" href="#presente">Conheça o nosso presente <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="map" role="group" aria-label="Locações dos filmes na Nova Zelândia" data-reveal>
+   <img loading="lazy" src="ilhas.svg" width="390" height="460" alt="Mapa da Ilha Norte e da Ilha Sul da Nova Zelândia">
+   <span class="north" aria-hidden="true">N<br>✧</span>
+   <button type="button" aria-pressed="true" data-id="0">Matamata</button>
+   <button type="button" aria-pressed="false" data-id="1">Kaitoke</button>
+   <button type="button" aria-pressed="false" data-id="2">Glenorchy</button>
+  </div>
+ </div>
+</section>
+
+<section id="presente" class="section gift" aria-labelledby="presente-titulo">
+ <div class="wrap narrow center" data-reveal>
+  <svg class="orn" aria-hidden="true"><use href="#sprig"/></svg>
+  <p class="eyebrow"><span class="num">IV</span> Nosso único presente</p>
+  <h2 id="presente-titulo">Uma viagem <i>a dois</i></h2>
+  <p class="lede">Se você quiser nos presentear, vamos adorar receber uma contribuição para a nossa lua de mel em Hobbiton, na Nova Zelândia.</p>
+  <button type="button" class="btn" id="giftOpen" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#gift"/></svg>Como presentear</button>
+ </div>
+</section>
+
+<section id="album" class="section section-sand" aria-labelledby="album-titulo">
+ <div class="wrap">
+  <header class="section-head center" data-reveal>
+   <p class="eyebrow"><span class="num">V</span> Nosso álbum</p>
+   <h2 id="album-titulo">A gente, <i>até aqui</i></h2>
+  </header>
+  <div class="gallery">
+   <button type="button" data-photo="1" data-reveal><img loading="lazy" width="775" height="1033" alt="Paulo e Karina ao sol" src="fotos/sol.jpg"></button>
+   <button type="button" data-photo="3" data-reveal><img loading="lazy" width="775" height="1033" alt="Um beijo diante da cachoeira" src="fotos/cachoeira.jpg"></button>
+   <button type="button" data-photo="5" data-reveal><img loading="lazy" width="775" height="1033" alt="Os dois tomando sorvete" src="fotos/sorvete.jpg"></button>
+  </div>
+  <div class="center" data-reveal>
+   <button type="button" class="btn" id="play" aria-haspopup="dialog"><svg class="icon icon-fill" aria-hidden="true"><use href="#icon-play"/></svg>Assistir às 8 fotos</button>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+ <div class="wrap footer-inner">
+  <a href="#inicio" class="monogram" aria-label="Karina e Paulo, voltar ao início">K<i>&amp;</i>P</a>
+  <p>Condado de Prata · Nova Prata, RS</p>
+  <a class="text-link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+ </div>
+</footer>
+
+<dialog id="giftBox" class="modal" aria-labelledby="gt">
+ <button type="button" class="close" aria-label="Fechar">×</button>
+ <svg class="orn" aria-hidden="true"><use href="#sprig"/></svg>
+ <h2 id="gt">Rumo a <i>Hobbiton</i></h2>
+ <p>Estamos organizando a forma de receber as contribuições. Por enquanto, fale com a gente pelo canal que você já usa para nos escrever.</p>
+ <blockquote>Karina e Paulo, quero contribuir para a viagem de vocês a Hobbiton. Como posso fazer?</blockquote>
+ <button type="button" class="btn" id="copy">Copiar mensagem</button>
+ <div role="status" id="copied" class="status"></div>
+</dialog>
+
+<dialog id="viewer" class="viewer" aria-label="Apresentação de fotos de Karina e Paulo">
+ <button type="button" class="close" aria-label="Fechar apresentação">×</button>
+ <div id="stage" class="stage"><img id="still" alt=""><div id="end" class="end" hidden><svg class="orn" aria-hidden="true"><use href="#sprig"/></svg><h2>Na próxima foto,<br><i>vem você também?</i></h2><p>Karina &amp; Paulo</p><button type="button" id="restart" class="btn btn-light">Assistir de novo</button></div></div>
+ <div class="tools"><button type="button" id="prev" aria-label="Foto anterior">←</button><button type="button" id="toggle">Pausar</button><button type="button" id="next" aria-label="Próxima foto">→</button><button type="button" id="full" aria-label="Tela cheia">⛶</button></div>
+ <p id="caption" class="caption" aria-live="polite"></p>
+</dialog>
+</body>
+</html>
