@@ -116,36 +116,32 @@ sound.addEventListener('click', () => {
 })
 ;['play', 'pause', 'volumechange'].forEach(ev => film.addEventListener(ev, syncSound))
 syncSound()
-/* Começa com som: tenta tocar com som direto; se o navegador bloquear,
-   mostra a abertura e o primeiro toque inicia o filme do começo, com som */
-const portal = by('portal'), portalBtn = by('portal-btn')
-function closePortal(){
- if (!portal || portal.hidden) return
- portal.classList.add('is-out')
- document.documentElement.classList.remove('has-portal')
- setTimeout(() => { portal.hidden = true }, 1200)
-}
-function startWithSound(){
- try { film.currentTime = 0 } catch {}
+/* O filme começa direto, sem botão: tenta com som; se o navegador bloquear,
+   toca na hora sem som e liga o som no primeiro clique, toque ou tecla na página */
+const GESTOS = ['click', 'touchend', 'keydown']
+function soundOnFirstGesture(e){
+ if (e.target && e.target.closest && e.target.closest('#sound')) { stopWaiting(); return } // o próprio botão cuida do som
+ if (!inView) return // só liga com o filme na tela
+ if (navigator.userActivation && !navigator.userActivation.isActive) return // rolagem não conta como gesto
  film.muted = false
  const p = film.play()
- if (p && p.catch) p.catch(() => {})
- closePortal(); syncSound()
+ const ok = () => { stopWaiting(); syncSound() }
+ if (p && p.then) p.then(ok, () => { film.muted = true; film.play().catch(() => {}); syncSound() })
+ else ok()
 }
-if (portal) portal.addEventListener('click', startWithSound) // toque em qualquer ponto da abertura
-addEventListener('keydown', e => { if (portal && !portal.hidden && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); startWithSound() } })
-;(function autoplayWithSound(){
- film.muted = false
- try { film.currentTime = 0 } catch {}
- const p = film.play()
- const blocked = () => {
-  film.muted = true; film.pause()
-  try { film.currentTime = 0 } catch {}
+function stopWaiting(){ GESTOS.forEach(g => removeEventListener(g, soundOnFirstGesture, true)) }
+;(function startDirect(){
+ const mutedStart = () => {
+  film.muted = true
+  GESTOS.forEach(g => addEventListener(g, soundOnFirstGesture, true))
+  if (!reduceMotion.matches) film.play().catch(() => {})
   syncSound()
-  if (portal) { portal.hidden = false; document.documentElement.classList.add('has-portal'); portalBtn && portalBtn.focus({ preventScroll: true }) }
  }
- if (p && p.then) p.then(() => { if (film.muted) blocked(); else syncSound() }, blocked)
- else blocked()
+ if (reduceMotion.matches) { film.autoplay = false; film.pause(); mutedStart(); return }
+ film.muted = false
+ const p = film.play()
+ if (p && p.then) p.then(syncSound, mutedStart)
+ else mutedStart()
 })()
 
 /* Economiza bateria: pausa o vídeo mudo quando o topo sai da tela */
