@@ -57,8 +57,8 @@
   <h1 id="titulo">Paulo <i>&amp;</i> Karina</h1>
  </div>
  <a class="hero-cue" href="#convite"><span class="sr-only">Ir para o convite</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
- <button type="button" class="sound" id="sound" aria-label="Ativar som"><svg class="icon icon-fill" aria-hidden="true"><use href="#note"/></svg><svg class="icon slash" aria-hidden="true"><path d="M4 20 20 4"/></svg></button>
 </section>
+<button type="button" class="sound" id="sound" aria-label="Ativar som"><svg class="icon icon-fill" aria-hidden="true"><use href="#note"/></svg><svg class="icon slash" aria-hidden="true"><path d="M4 20 20 4"/></svg></button>
 <div class="hero-subs" id="legenda" aria-hidden="true"><p lang="en"></p></div>
 
 <section id="convite" class="section" aria-labelledby="convite-titulo">
@@ -106,12 +106,7 @@
   <symbol id="sprig-foil" viewBox="0 0 166 36"><g fill="url(#foil)" stroke="url(#foil)"><use href="#ramo" transform="translate(73 0) scale(-1 1)"/><use href="#ramo" x="93"/><path d="M83 8Q84 19 91 21Q84 22 83 33Q82 22 75 21Q82 19 83 8"/></g></symbol>
   <symbol id="flourish" viewBox="0 0 80 80"><g fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round"><path d="M3 62V13Q3 3 13 3H62"/><path d="M10 46V18Q10 10 18 10H46"/><path d="M18 18C31 18 35 31 27 35C21 38 17 31 22 28"/></g><g fill="url(#foil)"><path d="M31 10C37 5 45 5 50 10C44 13 37 13 31 10Z"/><path d="M10 31C5 37 5 45 10 50C13 44 13 37 10 31Z"/><circle cx="36" cy="36" r="2"/><circle cx="62" cy="3" r="1.6"/><circle cx="3" cy="62" r="1.6"/></g></symbol>
  </defs></svg>
- <header class="book-head" data-reveal>
-  <div class="book-head-title">
-   <p class="eyebrow">Receitas do Condado</p>
-   <h2 id="receitas-titulo">À mesa de <i>Paulo e Karina</i></h2>
-  </div>
- </header>
+ <h2 class="sr-only" id="receitas-titulo">Receitas do Condado: à mesa de Paulo e Karina</h2>
  <div class="book-stage" id="bookStage">
   <div class="book" id="livro" tabindex="0" role="region" aria-roledescription="livro" aria-label="Livro de receitas do Condado" aria-describedby="bookHelp">
    <div class="page page-endpaper" data-title="Folha de guarda">
@@ -393,13 +388,12 @@
    </div>
   </div>
  </div>
- <div class="book-nav" id="bookNav" hidden>
-  <button type="button" class="book-btn" id="bookPrev" aria-label="Página anterior" aria-controls="livro"><svg class="icon" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
-  <div class="book-meta">
-   <p class="book-count" id="bookCount" aria-live="polite">Páginas 1 e 2 de 29</p>
-   <p class="sr-only" id="bookHelp">Arraste o canto da página, toque na borda ou use as setas para folhear.</p>
-  </div>
-  <button type="button" class="book-btn" id="bookNext" aria-label="Próxima página" aria-controls="livro"><svg class="icon" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+ <!-- sem controles visíveis: a própria página vira ao clique ou toque; isto serve só a leitores de tela -->
+ <div class="sr-only" id="bookNav" hidden>
+  <p id="bookHelp">Clique ou toque na página da direita para avançar e na da esquerda para voltar, ou use as setas do teclado.</p>
+  <button type="button" tabindex="-1" id="bookPrev" aria-controls="livro">Página anterior</button>
+  <p id="bookCount" aria-live="polite"></p>
+  <button type="button" tabindex="-1" id="bookNext" aria-controls="livro">Próxima página</button>
  </div>
 </section>
 

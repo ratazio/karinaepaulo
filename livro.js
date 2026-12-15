@@ -121,12 +121,11 @@ syncSound()
 const GESTOS = ['click', 'touchend', 'keydown']
 function soundOnFirstGesture(e){
  if (e.target && e.target.closest && e.target.closest('#sound')) { stopWaiting(); return } // o próprio botão cuida do som
- if (!inView) return // só liga com o filme na tela
  if (navigator.userActivation && !navigator.userActivation.isActive) return // rolagem não conta como gesto
  film.muted = false
  const p = film.play()
  const ok = () => { stopWaiting(); syncSound() }
- if (p && p.then) p.then(ok, () => { film.muted = true; film.play().catch(() => {}); syncSound() })
+ if (p && p.then) p.then(ok, err => { if (err && err.name === 'AbortError') return ok(); film.muted = true; film.play().catch(() => {}); syncSound() })
  else ok()
 }
 function stopWaiting(){ GESTOS.forEach(g => removeEventListener(g, soundOnFirstGesture, true)) }
@@ -429,21 +428,27 @@ if (book) {
   })
  }
 
- /* Ponteiro: arrastar o canto, tocar na borda, deslizar */
+ /* Ponteiro: clicar ou tocar na página, arrastar, deslizar */
  const local = e => { const r = book.getBoundingClientRect(), s = r.width / (single ? W : 2 * W) || 1; return { x: (e.clientX - r.left) / s, y: (e.clientY - r.top) / s } }
  const paperX = (pt, g) => g.slot === 'R' ? pt.x - g.ox : g.ox + g.w - pt.x
  function zone(pt){
+  // a página inteira responde: a da direita avança, a da esquerda volta
+  // (no celular, o terço esquerdo volta e o resto avança)
   if (pt.y < 0 || pt.y > H) return 0
-  if (single) return pt.x > W * .55 && pos < maxPos() ? 1 : pt.x < W * .35 && pos > 0 ? -1 : 0
-  if (pos === SPREADS) return pt.x < W ? -1 : 0
-  if (pt.x > W * 1.55 && pos < maxPos()) return 1
-  if (pt.x < W * .45 && pos > 0) return -1
-  return 0
+  if (pos === 0) return 1
+  if (pos === maxPos()) return -1
+  return pt.x > (single ? W * .33 : W) ? 1 : -1
  }
  function follow(t, pt, p){
-  let x = paperX(pt, t)
-  if (!t.fromCover) { const x0 = paperX(p.pt0, t); x = -t.w + (x - x0) * 2 * t.w / Math.max(40, t.w - x0) } // a folha vem de fora da tela
-  return { x, y: t.yc ? Math.min(pt.y, H) : Math.max(pt.y, 0) }
+  const x0 = paperX(p.pt0, t), yAbs = t.yc ? Math.min(pt.y, H) : Math.max(pt.y, 0)
+  let x = paperX(pt, t), y = yAbs
+  if (t.fromCover) {
+   // pegou longe da borda: a folha sai do repouso e alcança o dedo aos poucos, sem salto
+   const s = Math.max(t.w * .2, t.w + x0), dx = x - x0, yRel = clamp(t.yc + pt.y - p.pt0.y, 0, H)
+   x = Math.min(t.w, t.w + dx * 2 * t.w / s)
+   y = yRel + (yAbs - yRel) * Math.min(1, Math.abs(dx) / (t.w * .4))
+  } else { x = -t.w + (x - x0) * 2 * t.w / Math.max(40, t.w - x0) } // a folha vem de fora da tela
+  return { x, y }
  }
  book.addEventListener('pointerdown', e => {
   if (ptr || (e.pointerType === 'mouse' && e.button !== 0)) return
@@ -477,6 +482,7 @@ if (book) {
   if (e) try { book.releasePointerCapture(e.pointerId) } catch {}
   if (!p.moved) { if (!cancelled) go(p.dir); return }
   const t = turn, dxs = e ? e.clientX - p.x0 : 0
+  if (e && !cancelled && Math.hypot(dxs, e.clientY - p.y0) < 14) return go(p.dir) // toque um pouco tremido ainda é toque
   if (reduced() || !t || t.mode !== 'drag') {
    if (!cancelled && Math.abs(dxs) > 30) go(dxs < 0 ? 1 : -1)
    return
@@ -504,7 +510,7 @@ if (book) {
   if (e.pointerType !== 'mouse' || reduced()) return
   if (turn && turn.mode !== 'peek') return
   const pt = local(e), dir = zone(pt)
-  book.style.cursor = dir ? 'grab' : ''
+  book.style.cursor = dir ? 'pointer' : ''
   let want = null
   if (dir) {
    const g = geom(dir), yc = pt.y > H / 2 ? H : 0
@@ -528,7 +534,7 @@ if (book) {
  prevBtn.addEventListener('click', () => go(-1))
  nextBtn.addEventListener('click', () => go(1))
  section.addEventListener('keydown', e => {
-  if (e.altKey || e.ctrlKey || e.metaKey || !e.target.closest('.book, .book-nav')) return
+  if (e.altKey || e.ctrlKey || e.metaKey || !e.target.closest('.book')) return
   const k = { ArrowRight: () => go(1), ArrowLeft: () => go(-1), PageDown: () => go(1), PageUp: () => go(-1), Home: () => jump(0), End: () => jump(maxPos()) }[e.key]
   if (k) { e.preventDefault(); k() }
  })
