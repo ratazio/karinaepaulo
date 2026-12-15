@@ -1,4 +1,4 @@
-/* Karina & Paulo · v3 */
+/* Paulo & Karina · v3 */
 const by = id => document.getElementById(id)
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
 
@@ -91,7 +91,7 @@ addEventListener('orientationchange', () => setTimeout(syncFormat, 200))
 let resizeTimer
 addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(syncFormat, 250) })
 
-/* O filme termina com o próprio cartão "Karina & Paulo": o título do topo some nesse trecho */
+/* O filme termina com o próprio cartão "Paulo & Karina": o título do topo some nesse trecho */
 const CREDITS = 5.8 // segundos finais (cartão de título + escurecimento)
 film.addEventListener('timeupdate', () => {
  const d = film.duration
